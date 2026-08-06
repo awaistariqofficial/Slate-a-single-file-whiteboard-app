@@ -2,6 +2,9 @@
 
 A self-contained, infinite-canvas whiteboard that runs entirely in the browser — no build step, no dependencies, no server. Just open `Slate.html`.
 
+<img width="1280" height="800" alt="Slate App" src="https://github.com/user-attachments/assets/42dbef10-aa3d-4cec-99d9-8df4fe8fa27f" />
+
+
 ## Features
 
 - **Infinite canvas** — pan around freely with the hand tool, spacebar-drag, middle-click drag, two-finger touch, or your scroll wheel/trackpad
