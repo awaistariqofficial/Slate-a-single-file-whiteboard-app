@@ -2,8 +2,6 @@
 
 A self-contained, infinite-canvas whiteboard that runs entirely in the browser — no build step, no dependencies, no server. Just open `Slate.html`.
 
-<img width="1280" height="800" alt="Slate App" src="https://github.com/user-attachments/assets/42dbef10-aa3d-4cec-99d9-8df4fe8fa27f" />
-
 ## Features
 
 **Drawing**
@@ -42,6 +40,18 @@ If you've turned on [GitHub Pages](https://pages.github.com/) for this repo, you
 ```
 https://<your-username>.github.io/<repo-name>/Slate.html
 ```
+
+## Installing it as a desktop app
+
+Slate ships with a web app manifest (`manifest.json`) and a small offline service worker (`sw.js`), so once it's hosted somewhere over `https://` — GitHub Pages works great — your browser can install it as a real desktop app: its own window, no address bar, a dock/taskbar icon, and it still works offline after the first load.
+
+1. Push `Slate.html`, `manifest.json`, `sw.js`, `icon-192.png`, and `icon-512.png` to the repo together (same folder) and enable GitHub Pages.
+2. Open the GitHub Pages URL in Chrome or Edge.
+3. Click the install icon in the address bar (or the browser's menu → "Install Slate…").
+
+**Note:** this only works when the file is served over `http(s)://` — opening `Slate.html` directly from disk (`file://`) won't offer an install prompt, since browsers restrict that to secure/served origins. If you just want to open the file locally without any of this, that still works exactly as before; you just won't get the "installed app" treatment.
+
+If you want an actual native binary (a `.exe` / `.app` / `.deb` installer, not just a browser-installed shortcut), that's a heavier route using something like [Electron](https://www.electronjs.org/) or [Tauri](https://tauri.app/) to wrap the HTML in a native shell — happy to scaffold that project for you if you want to go that direction.
 
 ## Keyboard shortcuts
 
@@ -84,3 +94,7 @@ https://<your-username>.github.io/<repo-name>/Slate.html
 - **Text editing:** once placed, text can be moved, scaled, rotated, or deleted, but its content can't be edited afterward — delete and retype if you need to change it.
 - **Selectability:** images, text, and shapes are individually selectable objects; freehand pen/eraser/highlighter strokes are not (they're part of the page's ink layer, same as most lightweight whiteboard tools).
 - Everything runs client-side; nothing is uploaded anywhere.
+
+## License
+
+Use it, modify it, share it — no restrictions.

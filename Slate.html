@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Slate — Whiteboard</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#16161b">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -1777,6 +1781,13 @@
   setTool('pen');
   resize();
   loadPageState(0);
+
+  if('serviceWorker' in navigator){
+    // No-ops harmlessly when opened directly as a file:// page — this only
+    // takes effect once the app is served over http/https (e.g. GitHub Pages),
+    // which is also what's required for the browser's "Install" prompt.
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
 })();
 </script>
 </body>
