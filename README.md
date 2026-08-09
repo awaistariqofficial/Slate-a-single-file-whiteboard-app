@@ -1,6 +1,6 @@
 # Slate — a single-file whiteboard app
 
-A self-contained, infinite-canvas whiteboard that runs entirely in the browser — no build step, no dependencies, no server. Just open `Slate.html`.
+A self-contained, infinite-canvas whiteboard that runs entirely in the browser — no build step, no dependencies, no server. Just open `index.html`.
 
 ## Features
 
@@ -33,23 +33,23 @@ A self-contained, infinite-canvas whiteboard that runs entirely in the browser �
 
 ## Getting started
 
-Just open `Slate.html` in any modern browser (Chrome, Firefox, Safari, Edge). Double-click the file, or drag it into a browser tab.
+Just open `index.html` in any modern browser (Chrome, Firefox, Safari, Edge). Double-click the file, or drag it into a browser tab.
 
 If you've turned on [GitHub Pages](https://pages.github.com/) for this repo, you can also open it straight from a URL like:
 
 ```
-https://<your-username>.github.io/<repo-name>/Slate.html
+https://<your-username>.github.io/<repo-name>/index.html
 ```
 
 ## Installing it as a desktop app
 
 Slate ships with a web app manifest (`manifest.json`) and a small offline service worker (`sw.js`), so once it's hosted somewhere over `https://` — GitHub Pages works great — your browser can install it as a real desktop app: its own window, no address bar, a dock/taskbar icon, and it still works offline after the first load.
 
-1. Push `Slate.html`, `manifest.json`, `sw.js`, `icon-192.png`, and `icon-512.png` to the repo together (same folder) and enable GitHub Pages.
+1. Push `index.html`, `manifest.json`, `sw.js`, `icon-192.png`, and `icon-512.png` to the repo together (same folder) and enable GitHub Pages.
 2. Open the GitHub Pages URL in Chrome or Edge.
 3. Click the install icon in the address bar (or the browser's menu → "Install Slate…").
 
-**Note:** this only works when the file is served over `http(s)://` — opening `Slate.html` directly from disk (`file://`) won't offer an install prompt, since browsers restrict that to secure/served origins. If you just want to open the file locally without any of this, that still works exactly as before; you just won't get the "installed app" treatment.
+**Note:** this only works when the file is served over `http(s)://` — opening `index.html` directly from disk (`file://`) won't offer an install prompt, since browsers restrict that to secure/served origins. If you just want to open the file locally without any of this, that still works exactly as before; you just won't get the "installed app" treatment.
 
 If you want an actual native binary (a `.exe` / `.app` / `.deb` installer, not just a browser-installed shortcut), that's a heavier route using something like [Electron](https://www.electronjs.org/) or [Tauri](https://tauri.app/) to wrap the HTML in a native shell — happy to scaffold that project for you if you want to go that direction.
 
